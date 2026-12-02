@@ -177,6 +177,7 @@
 | [HeyGen](https://www.heygen.com/) |     CREATE ENGAGING VIDEOS 10X FASTER WITH AI  |
 | [2short.ai](https://2short.ai/?ref=awe50meAI) |     Elevate your YT content with AI generated shorts |
 | [Eightify](https://eightify.app/?ref=awe50meAI) |  YouTube summaries powered by ChatGPT |
+| [ViralForge](https://github.com/fendouai/ViralForge) | Local short-video structure analysis and editable VFML project exports through CLI and MCP. |
 
 ## audio tools
 | Awesome | Description |
