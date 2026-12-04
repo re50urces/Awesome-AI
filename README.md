@@ -105,6 +105,7 @@
 | [SEO AI](https://seo.ai/?ref=awe50meAI) |     The #1 AI Writer For SEO  |
 | [content at scale](https://contentatscale.ai/?ref=awe50meAI) |     AI Content Generator for Quality SEO Long Form Blog Posts  |
 | [jenni](https://jenni.ai/?ref=awe50meAI) |     Supercharge your writing with jenni AI  |
+| [Bibby](https://trybibby.com/?ref=awe50meAI) | AI LaTeX editor for researchers: find and cite sources, write with an AI co-author, get AI paper review, and collaborate in real time. |
 | [Taskade](https://taskade.com/?ref=awe50meAI) |     AI outlining and mind mapping tool for teams with real-time editing and chat.  |
 | [wordkraft](https://wordkraft.ai/?ref=awe50meAI) |     Create High-Quality Content Instantly With AI  |
 | [merlin](https://merlin.foyer.work/?ref=awe50meAI) |     Open AI’s GPT powered extension to use anywhere!  |
