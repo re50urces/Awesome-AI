@@ -177,6 +177,7 @@
 | [HeyGen](https://www.heygen.com/) |     CREATE ENGAGING VIDEOS 10X FASTER WITH AI  |
 | [2short.ai](https://2short.ai/?ref=awe50meAI) |     Elevate your YT content with AI generated shorts |
 | [Eightify](https://eightify.app/?ref=awe50meAI) |  YouTube summaries powered by ChatGPT |
+| [Kling AI](https://kling.ai/) |  AI video and 4K image generation studio with multi-shot storyboards, motion control, open-source [agent skills](https://github.com/klingai-tech/skills), and remote OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) |
 
 ## audio tools
 | Awesome | Description |
