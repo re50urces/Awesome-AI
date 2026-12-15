@@ -267,6 +267,7 @@
 | [Adzis app](https://app.adzis.com/?ref=awe50meAI) |     AI Content Generator App for eCommerce - Adzis  |
 | [ocaya](https://www.ocoya.com/?ref=awe50meAI) |     Become a Social Media Genius  |
 | [On-Page.ai](https://on-page.ai/?ref=awe50meAI) |     On-Page SEO Optimization Tool Helps You Rank - On-Page.ai  |
+| [LaunchFilter](https://launchfilter.com/) |     Filter 850+ startup & AI directories by DR, spam score, and no-badge rules |
 | [sapling](https://sapling.ai/?ref=awe50meAI) |     AI messaging assistant for customer-facing teams. Respond twice as fast.  |
 | [heyday](https://heyday.hootsuite.com/?ref=awe50meAI) |     Drive more e-commerce sales and deliver five-star customer service at scale with our conversational AI chatbot.  |
 | [linkfluence](https://www.linkfluence.com/?ref=awe50meAI) |     Enterprise Social Intelligence at Scale  |
