@@ -226,6 +226,7 @@
 | [steosvoice](https://cybervoice.io/en/?ref=awe50meAI) |     Your High-Quality Neural Voice AI  |
 | [fathom](https://hello.fathom.fm/?ref=awe50meAI) |     Discover podcasts at the speed of thought with mind-blowing AI-powered Search, Transcripts, Chapters, Clipping, and Highlights.  |
 | [wavtool](https://wavtool.com/?ref=awe50meAI) | AI-accelerated music production. Make high-quality music with an AI assistant. In the browser, for free. |
+| [Name in Tune](https://nameintune.com/) | Personalized English song gifts with lyrics review before paid recordings. |
 | [decoherence](https://www.decoherence.co/?ref=awe50meAI) | Make AI Music Videos |
 
 ## images tools
