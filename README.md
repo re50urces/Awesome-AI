@@ -287,6 +287,7 @@
 | Awesome | Description |
 | --- | --- |
 | [PhotoRoom](https://www.photoroom.com/?ref=awe50meAI) |     PhotoRoom - Remove Background and Create Product Pictures  |
+| [Kite (kite.new)](https://kite.new) |     Agent-first design tool with full Figma-class editing. Humans + agents on one canvas. Hosted MCP.  |
 | [IconifyAI.com](https://www.iconifyai.com/?ref=awe50meAI) |     Create an Icon that truly represents your app with AI  |
 | [beautiful ai](https://www.beautiful.ai/?ref=awe50meAI) |     Presentation software that designs for you.  |
 | [avatarai](https://avatarai.me/?ref=awe50meAI) |     Create your own AI-generated avatars  |
