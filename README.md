@@ -254,7 +254,7 @@
 | [Nero AI](https://ai.nero.com/?ref=awe50meAI) |     Enlarge your images without losing quality, automatically detect thousands of images and categorize your albums.  |
 | [removal.ai](https://removal.ai/?ref=awe50meAI) |     Remove Background From Image for Free Using Artificial Intelligence  |
 | [ZMO.AI](https://www.zmo.ai/background-ai/?ref=awe50meAI) |     Background Generator & Remover | Background AI  |
-| [Stable Diffusion](https://stablediffusionweb.com/?ref=awe50meAI) |     Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input, cultivates autonomous freedom to produce incredible imagery, empowers billions of people to create stunning art within seconds.  |
+| [Yeri AI (formerly Stable Diffusion Web)](https://yeri.ai/?ref=awe50meAI) |     Online AI image & video creation studio (formerly StableDiffusionWeb.com), supporting 20+ models including Stable Diffusion, Flux, and more directly in the browser.  |
 | [Playground AI](https://playgroundai.com/?ref=awe50meAI) | Create any image from your imagination |
 | [VectorArt.ai](https://vectorart.ai/?ref=awe50meAI) | Create vector images with AI |
 
