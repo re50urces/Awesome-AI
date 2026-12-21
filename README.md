@@ -459,3 +459,4 @@
 | [glass.ai](https://www.glass.ai/?ref=awe50meAI)| Transforming sector and company research with AI |
 | [ROCKSET](https://rockset.com/?ref=awe50meAI)| Build blazing fast search and AI applications in record time |
 | [fal](https://fal.ai/?ref=awe50meAI)| Build real-time AI applications with lightning fast inference (under ~120ms). |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Tutor skill with table-driven permissions, source-grounded study paths and scripted behavior checks; own-material generation requires API keys. |
