@@ -144,6 +144,7 @@
 | [veed io](https://www.veed.io/?ref=awe50meAI) |     VEED - Edit, Record & Livestream Video - Online  |
 | [runway](https://runwayml.com/?ref=awe50meAI) |     Everything you need to make content, fast.  |
 | [Fliki](https://fliki.ai/?ref=awe50meAI) |     Turn text into videos with AI voices  |
+| [MakeAIVideo](https://makeaivideo.ai) | Create AI-generated marketing and social videos from text prompts in the browser |
 | [synthesia](https://www.synthesia.io/?ref=awe50meAI) |     Create videos from plain text in minutes  |
 | [descript](https://www.descript.com/?ref=awe50meAI) |     All-in-one video & audio editing, as easy as a doc.  |
 | [typecast ai](https://typecast.ai/?ref=awe50meAI) |     Video creation made simple with AI voices and avatars  |
