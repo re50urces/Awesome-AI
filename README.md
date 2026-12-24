@@ -34,7 +34,8 @@
 | [Monica](https://monica.im/?ref=awe50meAI) |     YOUR CHATGPT POWERED AI ASSISTANT ON ALL WEBSITES  |
 | [alicent](https://alicent.ai/?ref=awe50meAI) |     A Gorgeous Extension for ChatGPT  |
 | [godmode](https://godmode.space/?ref=awe50meAI) |   |
-| [PageLines](https://www.pagelines.com/?ref=awe50meAI) | AI Agents to Enhance Your Website |
+| [PageLines](https://www.pagelines.com/?ref=awe50meAI) | AI Agents to Enhance Your Website|
+|[Seb AI](https://sebaioffical.lovable.app)|Free AI chat with free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4 and S4.1, no sign-up required, API available.| |
 
 ## All-in-one tools
 | Awesome | Description |
