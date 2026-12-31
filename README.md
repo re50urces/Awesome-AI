@@ -262,6 +262,7 @@
 | Awesome | Description |
 | --- | --- |
 | [syte ai](https://www.syte.ai/?ref=awe50meAI) |     The World's #1 Product Discovery Platform for eCommerce  |
+| [WareRushAI](https://warerushai.com) | Sub-200ms European cloud ERP & WMS with mobile barcode stocktake, forced dispatch, and composite product bundles |
 | [nureply](https://nureply.com/?ref=awe50meAI) |     Get 2.4x More Replies and Revenue with Cold Emails Powered by Advanced AI  |
 | [zia by zoho](https://www.zoho.com/zia/?ref=awe50meAI) |     Meet Zia, the AI-powered assistant for your business  |
 | [Adzis app](https://app.adzis.com/?ref=awe50meAI) |     AI Content Generator App for eCommerce - Adzis  |
